@@ -1,0 +1,5 @@
+Welcome to the Productivity Wiki!
+
+Here we will be collaboratively developing an open set of productivity principles--manifestos and charters.
+
+After reading the [Email Charter](http://emailcharter.org/) many years ago, and then recently Cal Newport's post about the [Attention Charter](http://calnewport.com/blog/2016/02/16/write-an-attention-charter/), I thought it would be good for productivity enthusiasts to catalog this material in an open commons way. So, here it is!
