@@ -3,4 +3,4 @@
 
 
 
-## My job do not include social media so ..
+## My job does not include social media so ..
